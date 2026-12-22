@@ -268,3 +268,11 @@ h2{font-size:clamp(27px,4vw,40px);line-height:1.15;letter-spacing:-.025em;margin
 .bonus-list li::before{content:"";position:absolute;left:0;top:2px;width:17px;height:17px;border-radius:50%;
   background:#ffffff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230284c7' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 13l4 4L19 7'/%3E%3C/svg%3E") center/10px no-repeat}
 @media (max-width:980px){.price-grid{grid-template-columns:1fr}.bonus-list{grid-template-columns:1fr}}
+
+/* Kontak ringkas, detail kontak di footer */
+.contact-card-single{grid-template-columns:1fr;justify-items:center;text-align:center}
+.contact-card-single .contact-copy{display:flex;flex-direction:column;align-items:center;max-width:560px}
+.contact-card-single .eyebrow{margin-bottom:10px}
+.footer-contact{margin:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;color:var(--muted);font-size:14px}
+.footer-contact a{color:#0369a1;font-weight:700;text-decoration:none}
+.footer-contact a:hover{text-decoration:underline}
