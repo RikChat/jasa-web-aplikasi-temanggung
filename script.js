@@ -37,3 +37,36 @@ if ('IntersectionObserver' in window) {
   track.addEventListener('touchend', function(){ stop(); start(); }, { passive: true });
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) start();
 })();
+
+/* Loading pantun berganti-ganti */
+(function(){
+  var loader = document.getElementById('loader');
+  var pantun = document.getElementById('loaderPantun');
+  if (!loader || !pantun) return;
+  var daftar = [
+    'Pergi ke pasar membeli pepaya,<br>pulangnya mampir membeli jamu.<br>Website rapi usaha pun jaya,<br>konsultasi gratis, yuk mulai dulu.',
+    'Naik sepeda ke Temanggung kota,<br>mampir sebentar membeli tembakau.<br>Ide aplikasi jangan dipendam saja,<br>ceritakan dulu, kami bantu wujudkan mau.',
+    'Pagi hari minum kopi hangat,<br>ditemani roti isi selai nanas.<br>Aplikasi cepat pelanggan pun lekat,<br>harga bersahabat mulai satu koma delapan.',
+    'Ke Jurang jalan-jalan sore,<br>melihat sawah hijau membentang.<br>Bonus SEO dasar ikut serta,<br>usaha Tuan makin dikenal orang.'
+  ];
+  var i = 0;
+  var ganti = setInterval(function(){
+    pantun.classList.add('swap');
+    setTimeout(function(){
+      i = (i + 1) % daftar.length;
+      pantun.innerHTML = daftar[i];
+      pantun.classList.remove('swap');
+    }, 300);
+  }, 1600);
+  function selesai(){
+    clearInterval(ganti);
+    loader.classList.add('done');
+    setTimeout(function(){ loader.remove(); }, 550);
+  }
+  if (document.readyState === 'complete') {
+    setTimeout(selesai, 1400);
+  } else {
+    window.addEventListener('load', function(){ setTimeout(selesai, 1200); });
+    setTimeout(selesai, 4500);
+  }
+})();
