@@ -44,10 +44,7 @@ if ('IntersectionObserver' in window) {
   var pantun = document.getElementById('loaderPantun');
   if (!loader || !pantun) return;
   var daftar = [
-    'Pergi ke pasar membeli pepaya,<br>website rapi, usaha pun jaya.',
-    'Naik sepeda ke Temanggung kota,<br>ide aplikasi, yuk wujudkan saja.',
-    'Pagi hari minum kopi hangat,<br>aplikasi cepat, pelanggan lekat.',
-    'Ke Jurang jalan-jalan sore,<br>bonus SEO, usaha makin oke.'
+    'Pagi hari minum kopi hangat,<br>aplikasi cepat, pelanggan lekat.'
   ];
   var i = 0;
   var ganti = setInterval(function(){
