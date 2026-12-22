@@ -375,3 +375,15 @@ h2,.card h3,.why h3,.steps h3,.work-body strong,.price-name,.bonus-title{color:v
 @media (max-width:560px){.top-strip a{display:none}}
 .site-header .header-cta{background:transparent;border:1px solid #ffffff;color:#ffffff}
 .showcase-card{color:#5b6b82}.showcase-head strong{color:var(--navy)}
+
+/* Footer ringkas tidak ketinggian */
+.footer-inner{padding:28px clamp(16px,4vw,40px) 84px;gap:12px}
+.brand-footer{flex-direction:row;gap:11px}
+.brand-footer img{width:40px;height:40px;border-radius:11px}
+.brand-footer .brand-text{align-items:flex-start;text-align:left}
+.brand-footer .brand-text strong{font-size:18px}
+.brand-footer .brand-text small{font-size:12px}
+.footer-nav{gap:8px}
+.footer-nav a{padding:7px 14px;font-size:13.5px}
+.footer-contact{font-size:13.5px}
+.footer-copy{padding-top:12px;font-size:12.5px}
