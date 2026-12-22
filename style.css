@@ -216,3 +216,27 @@ h2{font-size:clamp(27px,4vw,40px);line-height:1.15;letter-spacing:-.025em;margin
   .steps{display:grid;grid-template-columns:1fr 1fr;column-gap:44px}
   .steps li:nth-child(2){border-top:none}
 }
+
+/* Ikon kontak: satu warna gradasi brand, tidak warna-warni */
+.contact-icon-wa,.contact-icon-mail,.contact-icon-pin,.contact-icon-web{background:var(--grad)}
+
+/* Footer baru */
+.site-footer{background:linear-gradient(180deg,#ffffff,#f4f7ff)}
+.footer-inner{justify-items:center;text-align:center;gap:16px;padding-top:44px}
+.brand-footer{flex-direction:column;gap:12px}
+.brand-footer img{width:54px;height:54px;border-radius:16px;box-shadow:0 12px 30px rgba(37,99,235,.35)}
+.brand-footer .brand-text{align-items:center}
+.brand-footer .brand-text strong{font-size:21px}
+.brand-footer .brand-text small{display:block;font-size:13px}
+.footer-tagline{margin:0;max-width:34em;color:var(--muted);font-size:14.5px}
+.footer-nav{justify-content:center;gap:10px}
+.footer-nav a{padding:9px 17px;border:1px solid var(--line);border-radius:999px;background:#ffffff;
+  color:var(--text);font-size:14px;box-shadow:0 4px 14px rgba(16,24,40,.05)}
+.footer-nav a:hover{border-color:#c7d2fe;color:#6d28d9}
+.footer-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.footer-wa{display:inline-flex;align-items:center;padding:12px 24px;border-radius:999px;background:var(--grad);
+  color:#ffffff;font-weight:800;font-size:14.5px;text-decoration:none;box-shadow:0 12px 28px rgba(79,70,229,.35)}
+.footer-mail{display:inline-flex;align-items:center;padding:12px 22px;border-radius:999px;background:#ffffff;
+  border:1px solid var(--line);color:var(--text);font-weight:700;font-size:14.5px;text-decoration:none}
+.footer-copy{border-top:1px solid #e8edf7;padding-top:18px;width:100%}
+.contact-list .contact-icon{color:#ffffff}
