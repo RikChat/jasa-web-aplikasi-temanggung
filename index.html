@@ -117,32 +117,22 @@
         <li>Harga &amp; waktu dibahas sesuai kebutuhan</li>
       </ul>
     </div>
-    <div class="hero-visual" aria-label="Jendela kode RikDevAppStore">
-      <div class="code-window">
-        <div class="code-bar"><span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span><span class="code-tab">rikdevappstore.js</span></div>
-        <pre class="code-body" aria-hidden="true"><code><span class="tok-k">const</span> <span class="tok-v">jasa</span> = {
-  brand: <span class="tok-s">"RikDevAppStore"</span>,
-  lokasi: <span class="tok-s">"Temanggung"</span>,
-  layanan: [
-    <span class="tok-s">"website"</span>,
-    <span class="tok-s">"aplikasi Android"</span>,
-    <span class="tok-s">"chat &amp; komunitas"</span>,
-    <span class="tok-s">"toko &amp; kasir"</span>,
-  ],
-  seo: <span class="tok-k">true</span>,
-  konsultasi: <span class="tok-s">"gratis dulu"</span>,
-};
-
-<span class="tok-f">bangun</span>(jasa)
-  .<span class="tok-f">desain</span>(<span class="tok-s">"mobile-first"</span>)
-  .<span class="tok-f">luncurkan</span>();</code></pre>
-        <div class="code-apps">
-          <img src="/assets/icon-rik-free-chat-192.webp" alt="Ikon Rik Free Chat" width="36" height="36">
-          <img src="/assets/icon-temanggung-kita.png" alt="Ikon Temanggung Kita" width="36" height="36">
-          <img src="/assets/icon-saparik.png" alt="Ikon SapaRik" width="36" height="36">
-          <img src="/assets/icon-rik-my-bisnis.webp" alt="Ikon Rik My Bisnis Pro" width="36" height="36">
-          <a href="#portofolio">6 karya sudah live →</a>
+    <div class="hero-visual">
+      <div class="showcase-card">
+        <div class="showcase-head">
+          <img src="/assets/logo-code.svg" alt="Logo RikDevAppStore" width="44" height="44">
+          <div><strong>Karya yang sudah live</strong><small>Website &amp; aplikasi buatan RikDevAppStore</small></div>
+          <span class="showcase-count">6</span>
         </div>
+        <div class="showcase-grid">
+          <a class="showcase-app" href="#portofolio"><img src="/assets/icon-rik-free-chat-192.webp" alt="Ikon Rik Free Chat" width="52" height="52"><span>Rik Free Chat</span></a>
+          <a class="showcase-app" href="#portofolio"><img src="/assets/icon-temanggung-kita.png" alt="Ikon Temanggung Kita" width="52" height="52"><span>Temanggung Kita</span></a>
+          <a class="showcase-app" href="#portofolio"><img src="/assets/icon-saparik.png" alt="Ikon SapaRik" width="52" height="52"><span>SapaRik</span></a>
+          <a class="showcase-app" href="#portofolio"><img src="/assets/icon-rik-my-bisnis.webp" alt="Ikon Rik My Bisnis Pro" width="52" height="52"><span>Rik My Bisnis</span></a>
+          <a class="showcase-app" href="#portofolio"><img src="/assets/icon-rik-tools.png" alt="Ikon RikTools" width="52" height="52"><span>RikTools</span></a>
+          <a class="showcase-app" href="#portofolio"><img src="/assets/icon-pitch-to-glory.svg" alt="Ikon Pitch to Glory" width="52" height="52"><span>Pitch to Glory</span></a>
+        </div>
+        <a class="showcase-link" href="#portofolio">Lihat semua karya <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
@@ -302,13 +292,13 @@
         <p class="eyebrow eyebrow-light">Kontak</p>
         <h2>Punya ide website atau aplikasi?</h2>
         <p>Ceritakan kebutuhan Anda, nanti dibantu petakan fitur dan langkahnya. Konsultasi dulu tidak ada kewajiban apa-apa.</p>
-        <a class="btn btn-light" href="https://wa.me/6288227657358?text=Halo%20RikDevAppStore%2C%20saya%20ingin%20konsultasi%20pembuatan%20website%2Faplikasi." target="_blank" rel="noopener">Chat WhatsApp 0882-2765-7358</a>
+        <a class="btn btn-primary contact-cta" href="https://wa.me/6288227657358?text=Halo%20RikDevAppStore%2C%20saya%20ingin%20konsultasi%20pembuatan%20website%2Faplikasi." target="_blank" rel="noopener">Chat WhatsApp Sekarang</a>
       </div>
       <ul class="contact-list">
-        <li><span>WhatsApp</span><a href="https://wa.me/6288227657358" target="_blank" rel="noopener">0882-2765-7358</a></li>
-        <li><span>Email</span><a href="mailto:rikdevappstore@gmail.com">rikdevappstore@gmail.com</a></li>
-        <li><span>Lokasi</span><a href="https://maps.app.goo.gl/FcaiRc7D1SX4r2189" target="_blank" rel="noopener">Jurang, Temanggung, Jawa Tengah</a></li>
-        <li><span>Portofolio</span><a href="https://portofolio-thoriq-ichsani.vercel.app/" target="_blank" rel="noopener">portofolio-thoriq-ichsani.vercel.app</a></li>
+        <li><a class="contact-row" href="https://wa.me/6288227657358" target="_blank" rel="noopener"><span class="contact-icon contact-icon-wa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 1 1 6.98 3.86zm4.52-6.15c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.49-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg></span><span class="contact-text"><small>WhatsApp</small><strong>0882-2765-7358</strong></span><span class="contact-chev" aria-hidden="true">›</span></a></li>
+        <li><a class="contact-row" href="mailto:rikdevappstore@gmail.com"><span class="contact-icon contact-icon-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span><span class="contact-text"><small>Email</small><strong>rikdevappstore@gmail.com</strong></span><span class="contact-chev" aria-hidden="true">›</span></a></li>
+        <li><a class="contact-row" href="https://maps.app.goo.gl/FcaiRc7D1SX4r2189" target="_blank" rel="noopener"><span class="contact-icon contact-icon-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.8"/></svg></span><span class="contact-text"><small>Lokasi</small><strong>Jurang, Temanggung, Jawa Tengah</strong></span><span class="contact-chev" aria-hidden="true">›</span></a></li>
+        <li><a class="contact-row" href="https://portofolio-thoriq-ichsani.vercel.app/" target="_blank" rel="noopener"><span class="contact-icon contact-icon-web"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.9 5.7 3.9 9S14.5 18.4 12 21c-2.5-2.6-3.9-5.7-3.9-9S9.5 5.6 12 3z"/></svg></span><span class="contact-text"><small>Portofolio</small><strong>portofolio-thoriq-ichsani.vercel.app</strong></span><span class="contact-chev" aria-hidden="true">›</span></a></li>
       </ul>
     </div>
   </section>
