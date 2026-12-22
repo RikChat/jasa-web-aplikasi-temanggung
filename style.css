@@ -445,3 +445,24 @@ h2,.card h3,.why h3,.steps h3,.work-body strong,.price-name,.bonus-title,.showca
 .site-footer{background:#0f172a}
 .footer-wa{background:#2563eb;color:#ffffff;border-radius:12px}
 .footer-nav a,.footer-mail{border-radius:12px}
+
+/* Banner slide promo */
+.promo-banner{padding:18px max(20px,calc((100% - 1120px)/2)) 4px;background:#f8fafc}
+.promo-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.promo-track::-webkit-scrollbar{display:none}
+.promo-slide{flex:0 0 100%;scroll-snap-align:start;display:flex;flex-direction:column;gap:7px;
+  padding:24px;border-radius:12px;text-decoration:none}
+.promo-slide strong{font-size:clamp(21px,4.6vw,30px);line-height:1.18;letter-spacing:-.02em}
+.promo-slide small{font-size:14.5px;line-height:1.55}
+.promo-slide-blue{background:#2563eb;color:#ffffff}
+.promo-slide-blue small{color:#dbeafe}
+.promo-slide-light{background:#eff6ff;border:1px solid #dbeafe;color:#0f172a}
+.promo-slide-light small{color:#64748b}
+.promo-slide-navy{background:#0f172a;color:#ffffff}
+.promo-slide-navy small{color:#cbd5e1}
+.promo-tag{align-self:flex-start;background:#f7bb4b;color:#0f172a;font-weight:800;font-size:11.5px;
+  padding:4px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:.1em}
+.promo-tag-blue{background:#2563eb;color:#ffffff}
+.promo-dots{display:flex;justify-content:center;gap:7px;padding:12px 0 2px}
+.promo-dots span{width:8px;height:8px;border-radius:999px;background:#cbd5e1;transition:all .25s}
+.promo-dots span.on{width:24px;background:#2563eb}
