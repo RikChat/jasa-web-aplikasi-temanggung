@@ -405,3 +405,43 @@ h2,.card h3,.why h3,.steps h3,.work-body strong,.price-name,.bonus-title{color:v
   .footer-grid{grid-template-columns:1fr 1fr;gap:26px 20px;padding-top:30px}
   .footer-brand{grid-column:1/-1}
 }
+
+/* Flat seperti rik-tech-service: putih, biru #2563eb, slate, radius 12 */
+body{background:#f8fafc;color:#64748b}
+.top-strip{background:#0f172a}
+.site-header{background:#ffffff;border-bottom:1px solid #e2e8f0}
+.brand{color:#0f172a}.brand-text small{color:#64748b}
+.site-nav a{color:#475569}.site-nav a:hover{color:#2563eb}
+.site-header .header-cta{background:#2563eb;border-color:#2563eb;color:#ffffff}
+.hero{background:#f8fafc;color:#64748b}
+.hero h1{color:#0f172a}
+.hero-sub{color:#64748b}.hero-sub strong{color:#0f172a}
+.badge{background:#eff6ff;border:1px solid #dbeafe;color:#2563eb}
+.hero-points{color:#475569}
+.btn{border-radius:12px}
+.btn-primary{background:#2563eb;color:#ffffff;box-shadow:0 10px 24px rgba(37,99,235,.28)}
+.btn-ghost{background:#ffffff;border:1px solid #e2e8f0;color:#0f172a}
+.section{background:#f8fafc}
+#keunggulan,#proses,#faq{background:#ffffff}
+h2,.card h3,.why h3,.steps h3,.work-body strong,.price-name,.bonus-title,.showcase-head strong{color:#0f172a}
+.eyebrow{color:#2563eb}
+.card,.why,.work,.price-card,.showcase-card,.steps,.bonus-card,.more-card,.faq-list details,.showcase-app{
+  border-radius:12px;border:1px solid #e2e8f0;background:#ffffff;box-shadow:none}
+.card-icon,.more-icon{background:#eff6ff;color:#2563eb;border-radius:12px;box-shadow:none}
+.showcase-link,.price-cta{background:#eff6ff;color:#2563eb;border-radius:12px}
+.price-value{color:#2563eb}
+.price-featured{border:2px solid #2563eb}
+.price-badge{background:#2563eb;color:#ffffff}
+.price-featured .price-cta{background:#2563eb;color:#ffffff;box-shadow:0 10px 24px rgba(37,99,235,.28)}
+.bonus-card{background:#eff6ff;border-color:#dbeafe}
+.step-num{color:#2563eb}
+.faq-list details[open]{background:#f8fafc}
+.faq-list summary{color:#0f172a}
+.section-contact{background:#f8fafc}
+.contact-card{background:#ffffff;border:1px solid #e2e8f0;color:#64748b;border-radius:12px}
+.contact-card h2{color:#0f172a}
+.contact-copy p{color:#64748b}
+.contact-card .eyebrow{color:#2563eb}
+.site-footer{background:#0f172a}
+.footer-wa{background:#2563eb;color:#ffffff;border-radius:12px}
+.footer-nav a,.footer-mail{border-radius:12px}
