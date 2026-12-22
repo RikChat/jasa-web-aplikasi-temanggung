@@ -186,3 +186,33 @@ h2{font-size:clamp(27px,4vw,40px);line-height:1.15;letter-spacing:-.025em;margin
 .contact-list .contact-text strong{color:var(--text);font-size:15.5px}
 .contact-list .contact-text{text-transform:none;letter-spacing:0}
 @media (max-width:560px){.contact-list .contact-text strong{font-size:14px}}
+
+/* Kartu karya lainnya */
+.more-card{display:flex;align-items:center;gap:14px;margin-top:18px;padding:17px 19px;background:#ffffff;
+  border:1px solid var(--line);border-radius:20px;text-decoration:none;color:var(--text);
+  box-shadow:0 10px 30px rgba(16,24,40,.06);transition:transform .18s,border-color .18s,box-shadow .18s}
+.more-card:hover{transform:translateY(-3px);border-color:#c7d2fe;box-shadow:0 16px 38px rgba(37,99,235,.12)}
+.more-icon{flex:none;width:46px;height:46px;border-radius:15px;background:var(--grad);color:#ffffff;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(37,99,235,.35)}
+.more-icon svg{width:24px;height:24px}
+.more-text{display:flex;flex-direction:column;line-height:1.35;min-width:0}
+.more-text strong{font-size:16px}
+.more-text small{color:var(--muted);font-size:13.5px}
+.more-chev{margin-left:auto;flex:none;color:#b6c2d4;font-size:28px;line-height:1;font-weight:300}
+
+/* Proses kerja: timeline vertikal satu kartu */
+.steps{display:block;background:#ffffff;border:1px solid var(--line);border-radius:24px;
+  padding:10px 22px;box-shadow:0 14px 38px rgba(16,24,40,.06)}
+.steps li{position:relative;display:flex;gap:17px;background:none;border:none;border-radius:0;
+  padding:19px 0;box-shadow:none}
+.steps li+li{border-top:1px solid #eef1f8}
+.steps li:not(:last-child)::before{content:"";position:absolute;left:20px;top:66px;bottom:-6px;width:2px;
+  background:linear-gradient(180deg,#c7d2fe,#e0f2fe);border-radius:2px}
+.step-num{position:relative;z-index:1;width:42px;height:42px;border-radius:50%;font-size:16px;
+  box-shadow:0 8px 20px rgba(37,99,235,.35)}
+.steps h3{margin:7px 0 4px;font-size:17px}
+.steps p{font-size:14.5px}
+@media (min-width:981px){
+  .steps{display:grid;grid-template-columns:1fr 1fr;column-gap:44px}
+  .steps li:nth-child(2){border-top:none}
+}
