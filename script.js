@@ -1,6 +1,6 @@
 document.documentElement.classList.add('js');
 document.getElementById('tahun').textContent = new Date().getFullYear();
-var els = document.querySelectorAll('.card,.why,.work,.steps li,.faq-list details,.hero-card');
+var els = document.querySelectorAll('.card,.why,.work,.steps li,.faq-list details');
 els.forEach(function(el){ el.classList.add('reveal'); });
 if ('IntersectionObserver' in window) {
   var io = new IntersectionObserver(function(entries){

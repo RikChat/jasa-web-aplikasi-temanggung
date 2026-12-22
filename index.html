@@ -7,8 +7,9 @@
 <meta name="description" content="RikDevAppStore: jasa pembuatan website dan aplikasi di Temanggung oleh Thoriq Ichsani. Website, aplikasi Android, aplikasi chat & komunitas, toko & kasir, landing page. Konsultasi dulu via WhatsApp.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Thoriq Ichsani — RikDevAppStore">
-<meta name="theme-color" content="#6d28d9">
+<meta name="theme-color" content="#050816">
 <link rel="canonical" href="https://jasa-web-aplikasi-temanggung.vercel.app/">
+<link rel="icon" type="image/svg+xml" href="/assets/logo-code.svg">
 <link rel="icon" href="/assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -84,7 +85,7 @@
 <body>
 <header class="site-header">
   <a class="brand" href="#beranda" aria-label="RikDevAppStore — beranda">
-    <img src="/assets/logo-rikdevappstore.webp" alt="Logo RikDevAppStore" width="40" height="40">
+    <img src="/assets/logo-code.svg" alt="Logo RikDevAppStore" width="40" height="40">
     <span class="brand-text"><strong>RikDevAppStore</strong><small>Jasa Web &amp; Aplikasi Temanggung</small></span>
   </a>
   <nav class="site-nav" aria-label="Navigasi utama">
@@ -116,16 +117,32 @@
         <li>Harga &amp; waktu dibahas sesuai kebutuhan</li>
       </ul>
     </div>
-    <div class="hero-visual" aria-label="Contoh aplikasi yang sudah dibuat dan live">
-      <div class="hero-card">
-        <p class="hero-card-title">Aplikasi yang sudah live</p>
-        <ul class="hero-apps">
-          <li><img src="/assets/icon-rik-free-chat-192.webp" alt="Ikon Rik Free Chat" width="44" height="44"><span><strong>Rik Free Chat</strong><small>Aplikasi chat web &amp; Android</small></span></li>
-          <li><img src="/assets/icon-temanggung-kita.png" alt="Ikon Temanggung Kita" width="44" height="44"><span><strong>Temanggung Kita</strong><small>Forum warga Temanggung</small></span></li>
-          <li><img src="/assets/icon-saparik.png" alt="Ikon SapaRik" width="44" height="44"><span><strong>SapaRik</strong><small>Chat &amp; momen</small></span></li>
-          <li><img src="/assets/icon-rik-my-bisnis.webp" alt="Ikon Rik My Bisnis Pro" width="44" height="44"><span><strong>Rik My Bisnis Pro</strong><small>Aplikasi toko &amp; bisnis</small></span></li>
-        </ul>
-        <a class="hero-card-link" href="#portofolio">Lihat semua karya <span aria-hidden="true">→</span></a>
+    <div class="hero-visual" aria-label="Jendela kode RikDevAppStore">
+      <div class="code-window">
+        <div class="code-bar"><span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span><span class="code-tab">rikdevappstore.js</span></div>
+        <pre class="code-body" aria-hidden="true"><code><span class="tok-k">const</span> <span class="tok-v">jasa</span> = {
+  brand: <span class="tok-s">"RikDevAppStore"</span>,
+  lokasi: <span class="tok-s">"Temanggung"</span>,
+  layanan: [
+    <span class="tok-s">"website"</span>,
+    <span class="tok-s">"aplikasi Android"</span>,
+    <span class="tok-s">"chat &amp; komunitas"</span>,
+    <span class="tok-s">"toko &amp; kasir"</span>,
+  ],
+  seo: <span class="tok-k">true</span>,
+  konsultasi: <span class="tok-s">"gratis dulu"</span>,
+};
+
+<span class="tok-f">bangun</span>(jasa)
+  .<span class="tok-f">desain</span>(<span class="tok-s">"mobile-first"</span>)
+  .<span class="tok-f">luncurkan</span>();</code></pre>
+        <div class="code-apps">
+          <img src="/assets/icon-rik-free-chat-192.webp" alt="Ikon Rik Free Chat" width="36" height="36">
+          <img src="/assets/icon-temanggung-kita.png" alt="Ikon Temanggung Kita" width="36" height="36">
+          <img src="/assets/icon-saparik.png" alt="Ikon SapaRik" width="36" height="36">
+          <img src="/assets/icon-rik-my-bisnis.webp" alt="Ikon Rik My Bisnis Pro" width="36" height="36">
+          <a href="#portofolio">6 karya sudah live →</a>
+        </div>
       </div>
     </div>
   </section>
@@ -300,7 +317,7 @@
 <footer class="site-footer">
   <div class="footer-inner">
     <a class="brand brand-footer" href="#beranda">
-      <img src="/assets/logo-rikdevappstore.webp" alt="Logo RikDevAppStore" width="36" height="36" loading="lazy">
+      <img src="/assets/logo-code.svg" alt="Logo RikDevAppStore" width="36" height="36" loading="lazy">
       <span class="brand-text"><strong>RikDevAppStore</strong><small>Jasa pembuatan website &amp; aplikasi Temanggung</small></span>
     </a>
     <nav class="footer-nav" aria-label="Navigasi kaki">
