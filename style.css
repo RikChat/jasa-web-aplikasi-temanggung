@@ -314,3 +314,64 @@ h2{font-size:clamp(32px,4.8vw,50px);font-weight:800;letter-spacing:-.035em;line-
   h2{font-size:33px}
   .section{padding:52px 0}
 }
+
+/* Mirip referensi: biru royal + kuning, band penuh, kartu datar */
+:root{--royal:#0754b2;--royal-dark:#063c82;--navy:#172d4f;--yellow:#f7bb4b;--pale:#f3f7fe;--hair:#dce6f5}
+body{color:#5b6b82;background:#ffffff}
+main{max-width:none;padding:0}
+.top-strip{display:flex;align-items:center;gap:10px;padding:8px max(20px,calc((100% - 1120px)/2));
+  background:var(--royal-dark);color:#dbeafe;font-size:12.5px}
+.top-badge{background:var(--yellow);color:var(--navy);font-weight:800;padding:2px 10px;border-radius:999px;font-size:11.5px}
+.top-strip a{margin-left:auto;color:#ffffff;text-decoration:none;font-weight:600}
+.site-header{background:var(--royal);border-bottom:none;padding-inline:max(20px,calc((100% - 1120px)/2))}
+.brand{color:#ffffff}.brand-text small{color:#bfdbfe}
+.site-nav a{color:#e0ecfb}.site-nav a:hover{color:#ffffff}
+.header-cta{background:transparent;border:1px solid #ffffff;color:#ffffff;box-shadow:none}
+.hero{background:linear-gradient(120deg,#064b9d,#0754b2 55%,#0964d2);color:#ffffff;
+  padding-inline:max(20px,calc((100% - 1120px)/2))}
+.hero h1{color:#ffffff}
+.hero-sub{color:rgba(255,255,255,.86)}.hero-sub strong{color:#ffffff}
+.badge{background:transparent;border:1px solid rgba(255,255,255,.45);color:#ffffff}
+.hero-points{color:rgba(255,255,255,.9)}
+.btn{border-radius:8px}
+.btn-primary{background:var(--yellow);color:var(--navy);box-shadow:none}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#ffffff}
+.section{border-top:none;padding-inline:max(20px,calc((100% - 1120px)/2))}
+#keunggulan,#proses,#faq{background:var(--pale)}
+h2,.card h3,.why h3,.steps h3,.work-body strong,.price-name,.bonus-title{color:var(--navy)}
+.card h3,.why h3,.steps h3{font-weight:600}
+.eyebrow{color:var(--royal)}
+.card,.why,.work,.price-card,.showcase-card,.steps,.bonus-card,.more-card,.faq-list details{
+  border-radius:10px;border:1px solid var(--hair);box-shadow:none;background:#ffffff}
+.card-icon{background:#eef5fe;color:var(--royal);box-shadow:none;border-radius:12px}
+.showcase-app{border-radius:10px}
+.showcase-link{background:#eef5fe;color:var(--royal);border-radius:8px}
+.more-icon{background:#eef5fe;color:var(--royal);box-shadow:none}
+.step-num{background:none;color:var(--royal);box-shadow:none;width:auto;height:auto;font-size:14px;padding-top:8px}
+.steps li:not(:last-child)::before{display:none}
+.price-value{color:var(--royal)}
+.price-featured{border:2px solid var(--royal)}
+.price-badge{background:var(--yellow);color:var(--navy);box-shadow:none}
+.price-cta{border-radius:8px;background:#eef5fe;color:var(--royal)}
+.price-featured .price-cta{background:var(--yellow);color:var(--navy);box-shadow:none}
+.bonus-card{background:var(--pale)}
+.faq-list details[open]{background:#f6f9ff}
+.faq-list summary{color:var(--navy)}
+.section-contact{background:linear-gradient(120deg,#064b9d,#0964d2)}
+.contact-card{background:transparent;border:none;color:#ffffff}
+.contact-card h2{color:#ffffff}
+.contact-copy p{color:rgba(255,255,255,.86)}
+.contact-card .eyebrow{color:#bfdbfe}
+.site-footer{background:#06284b;border-top:none;color:#c7d7ee}
+.footer-inner{max-width:1120px}
+.brand-footer{color:#ffffff}.brand-footer .brand-text small{color:#9db8d9}
+.footer-tagline{color:#b9cde6}
+.footer-nav a{background:transparent;border-color:rgba(255,255,255,.28);color:#e6effa;box-shadow:none;border-radius:8px}
+.footer-nav a:hover{border-color:#ffffff;color:#ffffff}
+.footer-wa{background:var(--yellow);color:var(--navy);border-radius:8px;box-shadow:none}
+.footer-mail{background:transparent;border-color:rgba(255,255,255,.28);color:#ffffff;border-radius:8px}
+.footer-contact{color:#9db8d9}.footer-contact a{color:#ffffff}
+.footer-copy{border-top-color:rgba(255,255,255,.16);color:#8fa9c9}
+@media (max-width:560px){.top-strip a{display:none}}
+.site-header .header-cta{background:transparent;border:1px solid #ffffff;color:#ffffff}
+.showcase-card{color:#5b6b82}.showcase-head strong{color:var(--navy)}
