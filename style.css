@@ -387,3 +387,21 @@ h2,.card h3,.why h3,.steps h3,.work-body strong,.price-name,.bonus-title{color:v
 .footer-nav a{padding:7px 14px;font-size:13.5px}
 .footer-contact{font-size:13.5px}
 .footer-copy{padding-top:12px;font-size:12.5px}
+
+/* Footer kolom rata kiri */
+.footer-grid{max-width:1120px;margin:0 auto;padding:36px 20px 26px;display:grid;
+  grid-template-columns:1.4fr .7fr 1fr;gap:34px;text-align:left}
+.footer-brand p{margin:14px 0 0;color:#b9cde6;font-size:14px;line-height:1.65;max-width:30em}
+.footer-col{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.footer-col h3{margin:4px 0 6px;color:#ffffff;font-size:13px;text-transform:uppercase;letter-spacing:.16em}
+.footer-col a{color:#c7d7ee;text-decoration:none;font-size:14px;line-height:1.5;word-break:break-word}
+.footer-col a:hover{color:var(--yellow)}
+.footer-bottom{max-width:1120px;margin:0 auto;padding:16px 20px 84px;border-top:1px solid rgba(255,255,255,.16);
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.footer-bottom p{margin:0;color:#8fa9c9;font-size:13px}
+.footer-bottom a{color:#c7d7ee;text-decoration:none;font-size:13px;font-weight:700}
+.footer-bottom a:hover{color:var(--yellow)}
+@media (max-width:720px){
+  .footer-grid{grid-template-columns:1fr 1fr;gap:26px 20px;padding-top:30px}
+  .footer-brand{grid-column:1/-1}
+}
