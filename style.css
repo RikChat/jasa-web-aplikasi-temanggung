@@ -466,3 +466,23 @@ h2,.card h3,.why h3,.steps h3,.work-body strong,.price-name,.bonus-title,.showca
 .promo-dots{display:flex;justify-content:center;gap:7px;padding:12px 0 2px}
 .promo-dots span{width:8px;height:8px;border-radius:999px;background:#cbd5e1;transition:all .25s}
 .promo-dots span.on{width:24px;background:#2563eb}
+
+/* Footer sederhana + navigasi bawah */
+.footer-simple{max-width:1120px;margin:0 auto;padding:28px 20px 110px;display:flex;flex-direction:column;gap:12px}
+.footer-contact-line{margin:0;display:flex;flex-wrap:wrap;gap:8px;color:#8fa9c9;font-size:13.5px}
+.footer-contact-line a{color:#e6effa;text-decoration:none;font-weight:600}
+.footer-contact-line a:hover{color:#ffffff}
+.footer-copy-simple{margin:0;color:#8fa9c9;font-size:12.5px}
+.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;background:#ffffff;
+  border-top:1px solid #e2e8f0;box-shadow:0 -6px 24px rgba(15,23,42,.08);
+  padding:8px 6px calc(8px + env(safe-area-inset-bottom))}
+.bottom-item{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 2px;
+  color:#64748b;text-decoration:none;font-size:11.5px;font-weight:700;border-radius:10px}
+.bottom-item svg{width:23px;height:23px}
+.bottom-item:hover,.bottom-item:focus{color:#2563eb;background:#eff6ff}
+.wa-float{bottom:96px}
+@media (min-width:981px){
+  .bottom-nav{left:50%;right:auto;transform:translateX(-50%);bottom:18px;width:min(560px,92vw);
+    border:1px solid #e2e8f0;border-radius:16px;padding:8px}
+  .wa-float{bottom:110px}
+}
