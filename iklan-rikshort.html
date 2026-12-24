@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Iklan — RikShort Wenak</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #f6f8fb; color: #1c2733; min-height: 100vh;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 20px 16px 28px;
+  }
+  .label {
+    font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+    color: #6b7a8d; margin-bottom: 14px;
+  }
+  .slot {
+    width: 100%; max-width: 468px; min-height: 280px;
+    background: #ffffff; border: 1px solid #dfe7f0; border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    padding: 16px; text-align: center;
+  }
+  .slot .placeholder { color: #93a4b8; font-size: 14px; line-height: 1.6; }
+  .hint { margin-top: 18px; font-size: 14px; color: #43536a; text-align: center; line-height: 1.6; }
+  .timer { margin-top: 8px; font-size: 13px; color: #6b7a8d; }
+  footer { margin-top: auto; padding-top: 28px; font-size: 12px; color: #93a4b8; text-align: center; }
+</style>
+</head>
+<body>
+  <div class="label">Iklan</div>
+
+  <!-- ============================================================
+       SLOT IKLAN RIKSHORT WENAK
+       Tempel tag iklan Adsterra (native banner / banner) untuk
+       domain riktech.vercel.app di dalam div.slot-iklan di bawah ini,
+       menggantikan teks placeholder. Jangan memakai tag milik
+       domain/website lain.
+       ============================================================ -->
+  <div class="slot" id="slot-iklan">
+    <div class="placeholder">Ruang iklan<br>RikShort Wenak</div>
+    <!-- TEMPEL TAG ADSTERRA DI SINI -->
+  </div>
+
+  <p class="hint">Halaman iklan RikShort Wenak.<br>Tunggu beberapa saat, lalu kembali ke aplikasi.</p>
+  <p class="timer">Waktu di halaman ini: <span id="detik">0</span> detik</p>
+
+  <footer>&copy; RikTech IT Solutions</footer>
+
+<script>
+  (function () {
+    var mulai = Date.now();
+    var el = document.getElementById("detik");
+    setInterval(function () {
+      el.textContent = Math.floor((Date.now() - mulai) / 1000);
+    }, 500);
+  })();
+</script>
+</body>
+</html>
