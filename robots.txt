@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://riktech.vercel.app/sitemap.xml
+Sitemap: https://riktech.pages.dev/sitemap.xml
