@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://riktech.pages.dev/sitemap.xml
+Sitemap: https://jasa.riktech.id/sitemap.xml
